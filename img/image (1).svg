@@ -1,0 +1,17 @@
+<svg class="wires" width="880" height="520" viewBox="0 0 880 520" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="arr" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
+                  <path d="M0,0 L6,3.5 L0,7" fill="none" stroke="#c3c3be" stroke-width="1.4"></path>
+                </marker>
+              </defs>
+              <path id="w1" class="wire done" d="M232 100 H284" marker-end="url(#arr)"></path>
+              <path id="w2" class="wire live" d="M556 110 H608" marker-end="url(#arr)"></path>
+              <path id="wloop" class="wire" d="M712 62 V16 H420 V26" marker-end="url(#arr)"></path>
+              <path id="w3" class="wire" d="M712 160 V234 H420 V296" marker-end="url(#arr)"></path>
+              <path id="w4" class="wire" d="M556 352 H582 V331 H608" marker-end="url(#arr)"></path>
+              <path id="w5" class="wire" d="M556 392 H582 V433 H608" marker-end="url(#arr)"></path>
+              <path id="w6" class="wire" d="M816 331 H876"></path>
+              <path id="w7" class="wire" d="M816 433 H876"></path>
+              <text class="wire-label" id="lblLoop" x="530" y="11">yes → retry</text>
+              <text class="wire-label" id="lblMax" x="722" y="205">max retries → escalate</text>
+            </svg>
